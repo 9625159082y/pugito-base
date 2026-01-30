@@ -1,0 +1,1 @@
+<?php echo cleanEmail($content); ?><?php /**PATH C:\xampp\htdocs\pugito-base\application\resources\views/pages/emails/template.blade.php ENDPATH**/ ?>
